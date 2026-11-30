@@ -1,8 +1,8 @@
 # Pasar Malam Clash — Sinta vs Darma
 
 [![make.fun](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/c/best-two-player-fighting-game-20261129-1200)
-[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/syukuran/fightgame-1129-syukuran/rank.svg)](https://make.fun/c/best-two-player-fighting-game-20261129-1200)
-[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/syukuran/fightgame-1129-syukuran/reward.svg)](https://make.fun/c/best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/berkahmuse/fightgame-1129-syukuran/rank.svg)](https://make.fun/c/best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/berkahmuse/fightgame-1129-syukuran/reward.svg)](https://make.fun/c/best-two-player-fighting-game-20261129-1200)
 
 An original two-player fighting game for the [make.fun competition](https://make.fun/c/best-two-player-fighting-game-20261129-1200). Two silat fighters — **Sinta, Penari Silat** and **Darma, Jagoan Pasar** — duel under the neon string lights of a night market, ferris wheel turning behind the food stalls. Best of 3 rounds, 60 seconds each.
 
